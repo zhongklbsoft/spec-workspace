@@ -51,14 +51,6 @@ AGENTS.md -> spec-workspace/INDEX.md -> spec-workspace/WORKFLOW.md
 ## 目录结构
 
 ```text
-README.md                  # 中文说明，通常不复制到目标项目
-README.en.md               # English README, usually not copied into target projects
-CHANGELOG.md               # 模板版本变化
-CONTRIBUTING.md            # 贡献指南
-SECURITY.md                # 安全报告说明
-LICENSE                    # 开源许可证
-.github/                   # issue / PR 模板
-.gitignore                 # 模板仓库忽略规则
 AGENTS.md                  # AI 协作入口，复制到目标项目根目录
 spec-workspace/
   INDEX.md                 # 项目心智地图：模块清单与活跃任务索引

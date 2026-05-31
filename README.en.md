@@ -51,14 +51,6 @@ AGENTS.md -> spec-workspace/INDEX.md -> spec-workspace/WORKFLOW.md
 ## Directory Structure
 
 ```text
-README.md                  # Chinese README, usually not copied into target projects
-README.en.md               # English README, usually not copied into target projects
-CHANGELOG.md               # Template release notes
-CONTRIBUTING.md            # Contribution guide
-SECURITY.md                # Security reporting notes
-LICENSE                    # Open source license
-.github/                   # Issue and PR templates
-.gitignore                 # Ignore rules for this template repository
 AGENTS.md                  # AI collaboration entry point, copied into the target project root
 spec-workspace/
   INDEX.md                 # Project map: module list and active task index
